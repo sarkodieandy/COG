@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sermons | Church of God Deliverance</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{primary:'#0F172A',accent:'#D4AF37',soft:'#F1F5F9',bg:'#FAFAF9'},fontFamily:{sans:['Space+Grotesk','Manrope','system-ui','sans-serif']}}}};</script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-bg text-primary">
+  <header class="fixed w-full z-40 nav-blur">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a class="flex items-center gap-2 text-lg font-semibold" href="index.html">
+        <span class="w-10 h-10 rounded-xl gradient-gold flex items-center justify-center text-primary font-bold">CD</span>
+        Church of God Deliverance
+      </a>
+      <div class="flex items-center gap-3">
+        <button id="dark-toggle" class="p-2 rounded-full hover:bg-soft" aria-label="Toggle theme">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2m0 14v2m9-9h-2M5 12H3m14.95-6.95-1.414 1.414M7.464 16.536 6.05 17.95m0-11.9 1.414 1.414m11.486 11.486-1.414-1.414M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z"/></svg>
+        </button>
+        <a href="/dashboard/login.html" class="btn-primary px-4 py-2 rounded-xl text-sm">Login</a>
+      </div>
+    </div>
+  </header>
+  <main class="pt-28">
+    <section class="max-w-6xl mx-auto px-6">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-8" data-aos="fade-up">
+        <div>
+          <p class="badge-gold px-3 py-1 rounded-full inline-block">Message Library</p>
+          <h1 class="text-3xl font-semibold mt-3">Sermons & Teachings</h1>
+          <p class="text-muted">Stream, download notes, and share.</p>
+        </div>
+        <div class="flex gap-3">
+          <input type="search" placeholder="Search" class="px-4 py-3 rounded-2xl border border-primary/10 focus:border-primary outline-none">
+          <select class="px-4 py-3 rounded-2xl border border-primary/10 focus:border-primary outline-none">
+            <option>All Series</option>
+            <option>Resilient Faith</option>
+            <option>Advent</option>
+          </select>
+        </div>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6 auto-scroll" data-auto-scroll="0.5" data-aos="fade-up">
+        <article class="bg-white rounded-2xl shadow-lg card-hover overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=800&q=80" class="h-44 w-full object-cover" alt="Sermon">
+          <div class="p-4 space-y-2">
+            <p class="text-sm text-muted">Feb 17, 2026 • Pastor James</p>
+            <h3 class="text-lg font-semibold">Hope in Every Season</h3>
+            <a href="sermon-detail.html" class="text-primary font-semibold">Watch →</a>
+          </div>
+        </article>
+        <article class="bg-white rounded-2xl shadow-lg card-hover overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=800&q=80" class="h-44 w-full object-cover" alt="Sermon">
+          <div class="p-4 space-y-2">
+            <p class="text-sm text-muted">Feb 10, 2026 • Pastor Mia</p>
+            <h3 class="text-lg font-semibold">Unshakeable Joy</h3>
+            <a href="sermon-detail.html" class="text-primary font-semibold">Watch →</a>
+          </div>
+        </article>
+        <article class="bg-white rounded-2xl shadow-lg card-hover overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=800&q=80" class="h-44 w-full object-cover" alt="Sermon">
+          <div class="p-4 space-y-2">
+            <p class="text-sm text-muted">Feb 3, 2026 • Pastor Aaron</p>
+            <h3 class="text-lg font-semibold">Worship in the Waiting</h3>
+            <a href="sermon-detail.html" class="text-primary font-semibold">Watch →</a>
+          </div>
+        </article>
+        <article class="bg-white rounded-2xl shadow-lg card-hover overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=800&q=80" class="h-44 w-full object-cover" alt="Sermon">
+          <div class="p-4 space-y-2">
+            <p class="text-sm text-muted">Jan 27, 2026 • Pastor James</p>
+            <h3 class="text-lg font-semibold">Courage Under Pressure</h3>
+            <a href="sermon-detail.html" class="text-primary font-semibold">Watch →</a>
+          </div>
+        </article>
+        <article class="bg-white rounded-2xl shadow-lg card-hover overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=800&q=80" class="h-44 w-full object-cover" alt="Sermon">
+          <div class="p-4 space-y-2">
+            <p class="text-sm text-muted">Jan 20, 2026 • Pastor Mia</p>
+            <h3 class="text-lg font-semibold">Seeing God Clearly</h3>
+            <a href="sermon-detail.html" class="text-primary font-semibold">Watch →</a>
+          </div>
+        </article>
+        <article class="bg-white rounded-2xl shadow-lg card-hover overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=800&q=80" class="h-44 w-full object-cover" alt="Sermon">
+          <div class="p-4 space-y-2">
+            <p class="text-sm text-muted">Jan 13, 2026 • Pastor Aaron</p>
+            <h3 class="text-lg font-semibold">The Way of Grace</h3>
+            <a href="sermon-detail.html" class="text-primary font-semibold">Watch →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="bg-primary text-white py-10 mt-14" data-aos="fade-up">
+    <div class="max-w-6xl mx-auto px-6 flex justify-between items-center">
+      <p>© 2026 Church of God Deliverance</p>
+      <a href="/dashboard/login.html" class="hover:text-white">Dashboard Login</a>
+    </div>
+  </footer>
+  <script type="module" src="assets/js/main.js"></script>
+</body>
+</html>

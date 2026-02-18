@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Sermons | Admin</title><script src="https://cdn.tailwindcss.com"></script><link rel="stylesheet" href="assets/css/style.css"></head>
+<body class="min-h-screen">
+  <div class="lg:flex">
+    <aside class="sidebar w-72 p-6 space-y-4 min-h-screen border-r border-white/5">
+      <div class="flex items-center gap-3"><div class="w-10 h-10 rounded-2xl bg-white/10 flex items-center justify-center text-amber-200 font-bold">CD</div><div><p class="text-xs text-slate-400">Church of God Deliverance</p><h2 class="text-lg font-semibold">Admin</h2></div></div>
+      <nav class="space-y-1 text-slate-300">
+        <a class="block px-3 py-2 rounded-xl hover:bg-white/10" href="admin.html">Overview</a>
+        <a class="block px-3 py-2 rounded-xl hover:bg-white/10" href="members.html">Members</a>
+        <a class="block px-3 py-2 rounded-xl bg-white/10" href="sermons.html">Sermons</a>
+        <a class="block px-3 py-2 rounded-xl hover:bg-white/10" href="events.html">Events</a>
+        <a class="block px-3 py-2 rounded-xl hover:bg-white/10" href="donations.html">Donations</a>
+        <a class="block px-3 py-2 rounded-xl hover:bg-white/10" href="prayer.html">Prayer</a>
+      </nav>
+    </aside>
+    <main class="flex-1 p-6 lg:p-10 space-y-6">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+        <div>
+          <p class="text-xs text-slate-400">Content</p>
+          <h1 class="text-2xl font-semibold">Sermons</h1>
+        </div>
+        <button class="px-4 py-3 rounded-2xl bg-amber-300 text-slate-900 font-semibold">Upload Sermon</button>
+      </div>
+      <div class="glass rounded-2xl p-5 space-y-4">
+        <div class="grid md:grid-cols-2 gap-4">
+          <input class="px-4 py-3 rounded-2xl bg-white/5 border border-white/10 outline-none" placeholder="Title"/>
+          <input class="px-4 py-3 rounded-2xl bg-white/5 border border-white/10 outline-none" placeholder="Speaker"/>
+          <input class="px-4 py-3 rounded-2xl bg-white/5 border border-white/10 outline-none" placeholder="YouTube Link"/>
+          <input class="px-4 py-3 rounded-2xl bg-white/5 border border-white/10 outline-none" placeholder="Notes PDF URL"/>
+          <div class="flex items-center gap-2">
+            <input type="checkbox" class="w-4 h-4"> <span class="text-sm text-slate-300">Publish immediately</span>
+          </div>
+          <button class="px-4 py-3 rounded-2xl bg-emerald-400 text-slate-900 font-semibold">Save Sermon</button>
+        </div>
+      </div>
+      <div class="table-wrap glass rounded-2xl p-4">
+        <table class="min-w-full text-left text-sm">
+          <thead class="text-slate-400 uppercase text-xs"><tr><th class="py-2">Title</th><th>Speaker</th><th>Date</th><th>Status</th><th></th></tr></thead>
+          <tbody class="divide-y divide-white/5">
+            <tr class="hover:bg-white/5"><td class="py-3">Unshakeable Hope</td><td>Pastor James</td><td>Feb 17, 2026</td><td>Published</td><td class="text-right text-amber-200">Edit</td></tr>
+            <tr class="hover:bg-white/5"><td class="py-3">Seeing God Clearly</td><td>Pastor Mia</td><td>Feb 10, 2026</td><td>Draft</td><td class="text-right text-amber-200">Edit</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

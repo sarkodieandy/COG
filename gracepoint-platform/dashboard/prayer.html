@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Prayer Requests | Admin</title><script src="https://cdn.tailwindcss.com"></script><link rel="stylesheet" href="assets/css/style.css"></head>
+<body class="min-h-screen">
+  <div class="lg:flex">
+    <aside class="sidebar w-72 p-6 space-y-4 min-h-screen border-r border-white/5">
+      <div class="flex items-center gap-3"><div class="w-10 h-10 rounded-2xl bg-white/10 flex items-center justify-center text-amber-200 font-bold">CD</div><div><p class="text-xs text-slate-400">Church of God Deliverance</p><h2 class="text-lg font-semibold">Admin</h2></div></div>
+      <nav class="space-y-1 text-slate-300">
+        <a class="block px-3 py-2 rounded-xl hover:bg-white/10" href="admin.html">Overview</a>
+        <a class="block px-3 py-2 rounded-xl hover:bg-white/10" href="members.html">Members</a>
+        <a class="block px-3 py-2 rounded-xl hover:bg-white/10" href="sermons.html">Sermons</a>
+        <a class="block px-3 py-2 rounded-xl hover:bg-white/10" href="events.html">Events</a>
+        <a class="block px-3 py-2 rounded-xl hover:bg-white/10" href="donations.html">Donations</a>
+        <a class="block px-3 py-2 rounded-xl bg-white/10" href="prayer.html">Prayer</a>
+      </nav>
+    </aside>
+    <main class="flex-1 p-6 lg:p-10 space-y-6">
+      <div class="flex items-center justify-between">
+        <div>
+          <p class="text-xs text-slate-400">Care</p>
+          <h1 class="text-2xl font-semibold">Prayer Requests</h1>
+        </div>
+        <button class="px-4 py-3 rounded-2xl bg-emerald-400 text-slate-900 font-semibold">Mark all read</button>
+      </div>
+      <div class="space-y-4">
+        <article class="glass rounded-2xl p-4 flex items-start justify-between">
+          <div>
+            <p class="font-semibold">Healing for surgery</p>
+            <p class="text-sm text-slate-300">Maria • Private</p>
+            <p class="text-sm text-slate-400 mt-2">Facing surgery next week, praying for peace and recovery.</p>
+          </div>
+          <div class="flex gap-2">
+            <button data-approve class="px-3 py-2 rounded-xl bg-emerald-500/20 text-emerald-200">Approve</button>
+            <button data-delete class="px-3 py-2 rounded-xl bg-white/10">Delete</button>
+          </div>
+        </article>
+        <article class="glass rounded-2xl p-4 flex items-start justify-between">
+          <div>
+            <p class="font-semibold">Family strength</p>
+            <p class="text-sm text-slate-300">Williams • Public</p>
+            <p class="text-sm text-slate-400 mt-2">Lost a loved one and need comfort.</p>
+          </div>
+          <div class="flex gap-2">
+            <button data-approve class="px-3 py-2 rounded-xl bg-emerald-500/20 text-emerald-200">Approve</button>
+            <button data-delete class="px-3 py-2 rounded-xl bg-white/10">Delete</button>
+          </div>
+        </article>
+      </div>
+      <div id="toast" class="hidden fixed bottom-6 right-6 px-4 py-3 rounded-2xl bg-white/10 border border-white/20 text-white">Updated</div>
+    </main>
+  </div>
+  <script type="module" src="assets/js/dashboard.js"></script>
+</body>
+</html>

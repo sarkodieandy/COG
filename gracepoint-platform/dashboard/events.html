@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Events | Admin</title><script src="https://cdn.tailwindcss.com"></script><link rel="stylesheet" href="assets/css/style.css"></head>
+<body class="min-h-screen">
+  <div class="lg:flex">
+    <aside class="sidebar w-72 p-6 space-y-4 min-h-screen border-r border-white/5">
+      <div class="flex items-center gap-3"><div class="w-10 h-10 rounded-2xl bg-white/10 flex items-center justify-center text-amber-200 font-bold">CD</div><div><p class="text-xs text-slate-400">Church of God Deliverance</p><h2 class="text-lg font-semibold">Admin</h2></div></div>
+      <nav class="space-y-1 text-slate-300">
+        <a class="block px-3 py-2 rounded-xl hover:bg-white/10" href="admin.html">Overview</a>
+        <a class="block px-3 py-2 rounded-xl hover:bg-white/10" href="members.html">Members</a>
+        <a class="block px-3 py-2 rounded-xl hover:bg-white/10" href="sermons.html">Sermons</a>
+        <a class="block px-3 py-2 rounded-xl bg-white/10" href="events.html">Events</a>
+        <a class="block px-3 py-2 rounded-xl hover:bg-white/10" href="donations.html">Donations</a>
+        <a class="block px-3 py-2 rounded-xl hover:bg-white/10" href="prayer.html">Prayer</a>
+      </nav>
+    </aside>
+    <main class="flex-1 p-6 lg:p-10 space-y-6">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+        <div>
+          <p class="text-xs text-slate-400">Engagement</p>
+          <h1 class="text-2xl font-semibold">Events</h1>
+        </div>
+        <button class="px-4 py-3 rounded-2xl bg-amber-300 text-slate-900 font-semibold">Create Event</button>
+      </div>
+      <div class="glass rounded-2xl p-5 space-y-3">
+        <div class="grid md:grid-cols-2 gap-3">
+          <input class="px-4 py-3 rounded-2xl bg-white/5 border border-white/10 outline-none" placeholder="Event title"/>
+          <input class="px-4 py-3 rounded-2xl bg-white/5 border border-white/10 outline-none" placeholder="Date"/>
+          <input class="px-4 py-3 rounded-2xl bg-white/5 border border-white/10 outline-none" placeholder="Location"/>
+          <input class="px-4 py-3 rounded-2xl bg-white/5 border border-white/10 outline-none" placeholder="Capacity"/>
+          <input class="px-4 py-3 rounded-2xl bg-white/5 border border-white/10 outline-none" placeholder="Banner Image URL"/>
+          <button class="px-4 py-3 rounded-2xl bg-emerald-400 text-slate-900 font-semibold">Save Event</button>
+        </div>
+      </div>
+      <div class="grid md:grid-cols-3 gap-4">
+        <article class="card rounded-2xl p-4 bg-[#10172c]">
+          <p class="text-xs text-slate-400">Feb 24, 2026</p>
+          <h3 class="text-lg font-semibold">Night of Worship</h3>
+          <p class="text-sm text-slate-300">Venue: Main Auditorium</p>
+          <div class="flex items-center gap-2 mt-3">
+            <button class="px-3 py-2 rounded-xl bg-white/10 text-sm">Edit</button>
+            <button class="px-3 py-2 rounded-xl bg-white/10 text-sm">Registrations</button>
+          </div>
+        </article>
+        <article class="card rounded-2xl p-4 bg-[#10172c]">
+          <p class="text-xs text-slate-400">Mar 10, 2026</p>
+          <h3 class="text-lg font-semibold">Serve Day</h3>
+          <p class="text-sm text-slate-300">Venue: City Park</p>
+          <div class="flex items-center gap-2 mt-3">
+            <button class="px-3 py-2 rounded-xl bg-white/10 text-sm">Edit</button>
+            <button class="px-3 py-2 rounded-xl bg-white/10 text-sm">Registrations</button>
+          </div>
+        </article>
+        <article class="card rounded-2xl p-4 bg-[#10172c]">
+          <p class="text-xs text-slate-400">Apr 5, 2026</p>
+          <h3 class="text-lg font-semibold">Easter at Church of God Deliverance</h3>
+          <p class="text-sm text-slate-300">Venue: Arena</p>
+          <div class="flex items-center gap-2 mt-3">
+            <button class="px-3 py-2 rounded-xl bg-white/10 text-sm">Edit</button>
+            <button class="px-3 py-2 rounded-xl bg-white/10 text-sm">Registrations</button>
+          </div>
+        </article>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Settings | Church of God Deliverance</title><script src="https://cdn.tailwindcss.com"></script><link rel="stylesheet" href="assets/css/style.css"></head><body class="min-h-screen">
+<div class="lg:grid lg:grid-cols-5">
+  <aside class="sidebar lg:col-span-1 p-6 space-y-4 min-h-screen border-r border-white/5">
+    <div class="flex items-center gap-3"><div class="w-10 h-10 rounded-2xl bg-white/10 flex items-center justify-center text-amber-200 font-bold">CD</div><div><p class="text-xs text-slate-400">Church of God Deliverance</p><h2 class="text-lg font-semibold">Member</h2></div></div>
+    <nav class="space-y-1 text-slate-300">
+      <a class="block px-3 py-2 rounded-xl hover:bg-white/10" href="member.html">Overview</a>
+      <a class="block px-3 py-2 rounded-xl hover:bg-white/10" href="member-giving.html">My Giving</a>
+      <a class="block px-3 py-2 rounded-xl hover:bg-white/10" href="member-events.html">My Events</a>
+      <a class="block px-3 py-2 rounded-xl hover:bg-white/10" href="member-prayer.html">Prayer Requests</a>
+      <a class="block px-3 py-2 rounded-xl bg-white/10" href="member-settings.html">Settings</a>
+    </nav>
+  </aside>
+  <main class="lg:col-span-4 p-6 lg:p-10 space-y-8">
+    <div><p class="text-xs text-slate-400">Account</p><h1 class="text-2xl font-semibold">Settings</h1></div>
+    <div class="glass rounded-2xl p-6 space-y-4">
+      <div class="grid md:grid-cols-2 gap-4">
+        <input class="px-4 py-3 rounded-2xl bg-white/5 border border-white/10 outline-none" placeholder="Full name" value="Jordan Lee" />
+        <input class="px-4 py-3 rounded-2xl bg-white/5 border border-white/10 outline-none" placeholder="Email" value="jordan@example.com" />
+        <input class="px-4 py-3 rounded-2xl bg-white/5 border border-white/10 outline-none" placeholder="Phone" />
+        <select class="px-4 py-3 rounded-2xl bg-white/5 border border-white/10 outline-none"><option>Notification preference</option><option>Email</option><option>SMS</option></select>
+      </div>
+      <button class="px-4 py-3 rounded-2xl bg-amber-300 text-slate-900 font-semibold">Save Changes</button>
+    </div>
+    <div class="glass rounded-2xl p-6 space-y-3">
+      <h3 class="font-semibold text-lg">Password</h3>
+      <input type="password" class="w-full px-4 py-3 rounded-2xl bg-white/5 border border-white/10 outline-none" placeholder="New password" />
+      <button class="px-4 py-3 rounded-2xl bg-white/10 text-white">Update Password</button>
+    </div>
+  </main>
+</div>
+</body></html>

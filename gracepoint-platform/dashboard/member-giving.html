@@ -1,0 +1,33 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>My Giving | Church of God Deliverance</title><script src="https://cdn.tailwindcss.com"></script><link rel="stylesheet" href="assets/css/style.css"></head><body class="min-h-screen">
+<div class="lg:grid lg:grid-cols-5">
+  <aside class="sidebar lg:col-span-1 p-6 space-y-4 min-h-screen border-r border-white/5">
+    <div class="flex items-center gap-3"><div class="w-10 h-10 rounded-2xl bg-white/10 flex items-center justify-center text-amber-200 font-bold">CD</div><div><p class="text-xs text-slate-400">Church of God Deliverance</p><h2 class="text-lg font-semibold">Member</h2></div></div>
+    <nav class="space-y-1 text-slate-300">
+      <a class="block px-3 py-2 rounded-xl hover:bg-white/10" href="member.html">Overview</a>
+      <a class="block px-3 py-2 rounded-xl bg-white/10" href="member-giving.html">My Giving</a>
+      <a class="block px-3 py-2 rounded-xl hover:bg-white/10" href="member-events.html">My Events</a>
+      <a class="block px-3 py-2 rounded-xl hover:bg-white/10" href="member-prayer.html">Prayer Requests</a>
+      <a class="block px-3 py-2 rounded-xl hover:bg-white/10" href="member-settings.html">Settings</a>
+    </nav>
+  </aside>
+  <main class="lg:col-span-4 p-6 lg:p-10 space-y-8">
+    <div class="flex items-center justify-between"><div><p class="text-xs text-slate-400">Giving</p><h1 class="text-2xl font-semibold">My Giving</h1></div><a href="/website/giving.html" class="text-sm text-amber-200">Give Online</a></div>
+    <div class="glass rounded-2xl p-6 space-y-4">
+      <div class="flex flex-wrap gap-3 items-center">
+        <button class="px-4 py-2 rounded-xl bg-white/10 text-sm">Filter: This Year</button>
+        <button class="px-4 py-2 rounded-xl bg-white/10 text-sm">Download Receipts</button>
+      </div>
+      <div class="table-wrap">
+        <table class="min-w-full text-left text-sm">
+          <thead class="text-slate-400 uppercase text-xs"><tr><th class="py-2">Amount</th><th>Type</th><th>Date</th><th>Receipt</th></tr></thead>
+          <tbody class="divide-y divide-white/5">
+            <tr class="hover:bg-white/5"><td class="py-3">$250</td><td>Tithe</td><td>Feb 14, 2026</td><td><button class="text-amber-200">Download</button></td></tr>
+            <tr class="hover:bg-white/5"><td class="py-3">$120</td><td>Missions</td><td>Jan 28, 2026</td><td><button class="text-amber-200">Download</button></td></tr>
+            <tr class="hover:bg-white/5"><td class="py-3">$75</td><td>Building</td><td>Jan 8, 2026</td><td><button class="text-amber-200">Download</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+</div>
+</body></html>

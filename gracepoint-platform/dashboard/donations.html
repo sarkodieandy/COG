@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Donations | Admin</title><script src="https://cdn.tailwindcss.com"></script><link rel="stylesheet" href="assets/css/style.css"></head>
+<body class="min-h-screen">
+  <div class="lg:flex">
+    <aside class="sidebar w-72 p-6 space-y-4 min-h-screen border-r border-white/5">
+      <div class="flex items-center gap-3"><div class="w-10 h-10 rounded-2xl bg-white/10 flex items-center justify-center text-amber-200 font-bold">CD</div><div><p class="text-xs text-slate-400">Church of God Deliverance</p><h2 class="text-lg font-semibold">Admin</h2></div></div>
+      <nav class="space-y-1 text-slate-300">
+        <a class="block px-3 py-2 rounded-xl hover:bg-white/10" href="admin.html">Overview</a>
+        <a class="block px-3 py-2 rounded-xl hover:bg-white/10" href="members.html">Members</a>
+        <a class="block px-3 py-2 rounded-xl hover:bg-white/10" href="sermons.html">Sermons</a>
+        <a class="block px-3 py-2 rounded-xl hover:bg-white/10" href="events.html">Events</a>
+        <a class="block px-3 py-2 rounded-xl bg-white/10" href="donations.html">Donations</a>
+        <a class="block px-3 py-2 rounded-xl hover:bg-white/10" href="prayer.html">Prayer</a>
+      </nav>
+    </aside>
+    <main class="flex-1 p-6 lg:p-10 space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+        <div>
+          <p class="text-xs text-slate-400">Finance</p>
+          <h1 class="text-2xl font-semibold">Donations</h1>
+        </div>
+        <div class="flex gap-2">
+          <input type="date" class="px-4 py-3 rounded-2xl bg-white/5 border border-white/10 outline-none"/>
+          <button class="px-4 py-3 rounded-2xl bg-amber-300 text-slate-900 font-semibold">Export CSV</button>
+        </div>
+      </div>
+      <div class="table-wrap glass rounded-2xl p-4">
+        <table class="min-w-full text-left text-sm">
+          <thead class="text-slate-400 uppercase text-xs"><tr><th class="py-2">Name</th><th>Amount</th><th>Type</th><th>Date</th><th>Reference</th></tr></thead>
+          <tbody class="divide-y divide-white/5">
+            <tr class="hover:bg-white/5"><td class="py-3">Michael Kim</td><td>$500</td><td>Tithe</td><td>Feb 17, 2026</td><td>#CGD-2841</td></tr>
+            <tr class="hover:bg-white/5"><td class="py-3">Sarah Lee</td><td>$220</td><td>Missions</td><td>Feb 16, 2026</td><td>#CGD-2838</td></tr>
+            <tr class="hover:bg-white/5"><td class="py-3">River Chen</td><td>$1200</td><td>Building</td><td>Feb 15, 2026</td><td>#CGD-2832</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

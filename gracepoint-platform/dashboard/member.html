@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Member Portal | Church of God Deliverance</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="min-h-screen">
+  <div class="lg:grid lg:grid-cols-5">
+    <aside class="sidebar lg:col-span-1 p-6 space-y-4 min-h-screen border-r border-white/5">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-2xl bg-white/10 flex items-center justify-center text-amber-200 font-bold">CD</div>
+        <div>
+          <p class="text-xs text-slate-400">Church of God Deliverance</p>
+          <h2 class="text-lg font-semibold">Member</h2>
+        </div>
+      </div>
+      <nav class="space-y-1 text-slate-300">
+        <a class="block px-3 py-2 rounded-xl bg-white/10" href="member.html">Overview</a>
+        <a class="block px-3 py-2 rounded-xl hover:bg-white/10" href="member-giving.html">My Giving</a>
+        <a class="block px-3 py-2 rounded-xl hover:bg-white/10" href="member-events.html">My Events</a>
+        <a class="block px-3 py-2 rounded-xl hover:bg-white/10" href="member-prayer.html">Prayer Requests</a>
+        <a class="block px-3 py-2 rounded-xl hover:bg-white/10" href="member-settings.html">Settings</a>
+      </nav>
+    </aside>
+    <main class="lg:col-span-4 p-6 lg:p-10 space-y-8">
+      <div class="flex items-center justify-between">
+        <div>
+          <p class="text-xs text-slate-400">Welcome back</p>
+          <h1 class="text-2xl font-semibold">Member Overview</h1>
+        </div>
+        <a href="/website/index.html" class="text-sm text-amber-200">Back to site</a>
+      </div>
+      <section class="grid md:grid-cols-3 gap-4">
+        <div class="card rounded-2xl p-5 bg-[#10172c]">
+          <p class="text-sm text-slate-400">Total Giving This Year</p>
+          <p class="text-2xl font-semibold mt-2">$4,820</p>
+        </div>
+        <div class="card rounded-2xl p-5 bg-[#10172c]">
+          <p class="text-sm text-slate-400">Upcoming Events</p>
+          <p class="text-2xl font-semibold mt-2">3</p>
+        </div>
+        <div class="card rounded-2xl p-5 bg-[#10172c]">
+          <p class="text-sm text-slate-400">Ministry Status</p>
+          <p class="text-2xl font-semibold mt-2">Worship Team</p>
+        </div>
+      </section>
+      <section class="glass rounded-2xl p-6">
+        <h3 class="text-lg font-semibold mb-4">Activity</h3>
+        <ul class="space-y-3 text-sm text-slate-300">
+          <li class="flex justify-between">Registered: Night of Worship <span class="text-slate-500">Today</span></li>
+          <li class="flex justify-between">Donation: $250 Tithes <span class="text-slate-500">Feb 14</span></li>
+          <li class="flex justify-between">Prayer submitted <span class="text-slate-500">Feb 10</span></li>
+        </ul>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

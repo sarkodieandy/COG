@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Church of God Deliverance – Experience Faith. Find Family. Discover Purpose.">
+  <title>Church of God Deliverance | Experience Faith</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#0F172A',
+            accent: '#D4AF37',
+            soft: '#F1F5F9',
+            bg: '#FAFAF9'
+          },
+          fontFamily: {
+            sans: ['Space Grotesk','Manrope','system-ui','sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-bg text-primary">
+  <header class="fixed w-full z-40 nav-blur">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a class="flex items-center gap-2 text-lg font-semibold" href="/website/index.html">
+        <span class="w-10 h-10 rounded-xl gradient-gold flex items-center justify-center text-primary font-bold">CD</span>
+        Church of God Deliverance
+      </a>
+      <nav class="hidden lg:flex items-center gap-6 text-sm font-medium">
+        <a href="#about" class="hover:text-accent">About</a>
+        <a href="#sermons" class="hover:text-accent">Sermons</a>
+        <a href="#events" class="hover:text-accent">Events</a>
+        <a href="giving.html" class="hover:text-accent">Giving</a>
+        <a href="contact.html" class="hover:text-accent">Contact</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <button id="dark-toggle" aria-label="Toggle dark mode" class="p-2 rounded-full hover:bg-soft transition">
+          <span class="sr-only">Toggle theme</span>
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2m0 14v2m9-9h-2M5 12H3m14.95-6.95-1.414 1.414M7.464 16.536 6.05 17.95m0-11.9 1.414 1.414m11.486 11.486-1.414-1.414M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z"/></svg>
+        </button>
+        <a href="/dashboard/login.html" class="hidden sm:inline-flex btn-primary px-4 py-2 rounded-xl text-sm">Login</a>
+        <button id="nav-toggle" class="lg:hidden p-2 rounded-xl hover:bg-soft" aria-label="Toggle navigation">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="nav-menu" class="hidden flex-col gap-2 px-6 pb-4 lg:hidden">
+      <a href="#about" class="py-2 border-b border-soft">About</a>
+      <a href="#sermons" class="py-2 border-b border-soft">Sermons</a>
+      <a href="#events" class="py-2 border-b border-soft">Events</a>
+      <a href="giving.html" class="py-2 border-b border-soft">Giving</a>
+      <a href="contact.html" class="py-2">Contact</a>
+    </div>
+  </header>
+
+  <main class="pt-24">
+    <section class="relative min-h-[90vh] flex items-center overflow-hidden">
+      <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=80" class="absolute inset-0 w-full h-full object-cover" alt="Sanctuary">
+      <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/55 to-black/70"></div>
+      <div class="relative max-w-6xl mx-auto px-6 text-white space-y-5" data-aos="fade-up">
+        <p class="text-sm tracking-wide uppercase text-white/80">Sundays 9:00 AM & 11:00 AM • 1254 Grace Ave, Cityname</p>
+        <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl leading-tight">Experience Faith.<br>Find Family.<br>Discover Purpose.</h1>
+        <div class="flex gap-3 flex-wrap">
+          <a href="#about" class="px-5 py-3 rounded-full bg-[#d4af37] text-primary font-semibold shadow-lg hover:scale-[1.01] transition">Join us this Sunday</a>
+          <a href="https://www.youtube.com/results?search_query=church+live+service" class="px-5 py-3 rounded-full border border-white/50 text-white hover:bg-white/10 transition" target="_blank" rel="noreferrer">Watch Live</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section-padding bg-white" data-aos="fade-up">
+      <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-10 items-center">
+        <div class="rounded-3xl overflow-hidden shadow-lg">
+          <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=1200&q=80" alt="Community" class="w-full h-full object-cover">
+        </div>
+        <div>
+          <p class="text-xs tracking-[0.2em] uppercase text-muted">Who we are</p>
+          <h2 class="text-3xl font-serif mt-2 mb-3">A Community of Grace</h2>
+          <p class="text-muted mb-4">We believe church is more than a building; it is family. We are committed to helping you grow in faith, connect with others, and live your God-given purpose in a modern, welcoming environment.</p>
+          <a href="about.html" class="px-5 py-3 rounded-full bg-primary text-white inline-flex items-center gap-2">Learn More About Us</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-padding bg-soft" id="sermons" data-aos="fade-up">
+      <div class="max-w-6xl mx-auto px-6 space-y-6">
+        <div class="text-center space-y-2">
+          <p class="text-xs tracking-[0.2em] uppercase text-muted">Latest Message</p>
+          <h2 class="text-3xl font-serif">Watch the Latest Sermon</h2>
+        </div>
+        <div class="grid md:grid-cols-2 gap-6 items-center">
+          <div class="rounded-3xl overflow-hidden shadow-xl">
+            <img src="https://images.unsplash.com/photo-1470790376778-a9fbc86d70e2?auto=format&fit=crop&w=1200&q=80" class="w-full h-[340px] object-cover" alt="Latest sermon">
+          </div>
+          <div class="bg-white rounded-3xl shadow-lg p-6 space-y-3">
+            <p class="text-xs uppercase text-muted">Current series</p>
+            <h3 class="text-2xl font-serif">Walking in Purpose</h3>
+            <p class="text-muted text-sm">Pastor Anthony Carter • February 18, 2026</p>
+            <p class="text-muted">Discover how to live with clarity, courage, and calling in every season.</p>
+            <a href="sermon-detail.html" class="inline-flex px-5 py-3 rounded-full bg-[#d4af37] text-primary font-semibold">Watch Now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="events" class="section-padding bg-white" data-aos="fade-up">
+      <div class="max-w-6xl mx-auto px-6 space-y-6">
+        <div class="flex items-center justify-between">
+          <div>
+            <p class="text-xs tracking-[0.2em] uppercase text-muted">Calendar</p>
+            <h2 class="text-3xl font-serif">Upcoming Events</h2>
+          </div>
+          <a href="events.html" class="text-sm text-primary font-semibold">View all events</a>
+        </div>
+        <div class="grid md:grid-cols-3 gap-4 auto-scroll" data-auto-scroll="0.7">
+          <article class="rounded-2xl border border-primary/5 shadow-sm overflow-hidden bg-white card-hover">
+            <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?auto=format&fit=crop&w=900&q=80" class="h-48 w-full object-cover" alt="Night of Worship">
+            <div class="p-4 space-y-2">
+              <p class="text-xs uppercase text-muted">Nov 24 • 7:00 PM</p>
+              <h3 class="text-lg font-semibold">Night of Worship</h3>
+              <p class="text-sm text-muted">Join us for an immersive time of worship in the main sanctuary.</p>
+              <a href="event-detail.html" class="text-sm text-primary font-semibold">RSVP →</a>
+            </div>
+          </article>
+          <article class="rounded-2xl border border-primary/5 shadow-sm overflow-hidden bg-white card-hover">
+            <img src="https://images.unsplash.com/photo-1464047736614-af63643285bf?auto=format&fit=crop&w=900&q=80" class="h-48 w-full object-cover" alt="Dinner">
+            <div class="p-4 space-y-2">
+              <p class="text-xs uppercase text-muted">Nov 19 • 6:30 PM</p>
+              <h3 class="text-lg font-semibold">Newcomers Dinner</h3>
+              <p class="text-sm text-muted">Meet the pastors, hear the story, and discover next steps.</p>
+              <a href="event-detail.html" class="text-sm text-primary font-semibold">Register →</a>
+            </div>
+          </article>
+          <article class="rounded-2xl border border-primary/5 shadow-sm overflow-hidden bg-white card-hover">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=80" class="h-48 w-full object-cover" alt="Outreach">
+            <div class="p-4 space-y-2">
+              <p class="text-xs uppercase text-muted">Nov 20 • 9:00 AM</p>
+              <h3 class="text-lg font-semibold">City Outreach</h3>
+              <p class="text-sm text-muted">Serve our local community with food relief and prayer.</p>
+              <a href="event-detail.html" class="text-sm text-primary font-semibold">Sign Up →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-padding bg-soft" data-aos="fade-up">
+      <div class="max-w-6xl mx-auto px-6 text-center space-y-8">
+        <div>
+          <p class="text-xs tracking-[0.2em] uppercase text-muted">Get Involved</p>
+          <h2 class="text-3xl font-serif">Our Ministries</h2>
+        </div>
+        <div class="grid sm:grid-cols-3 gap-4">
+          <div class="bg-white rounded-2xl border border-primary/5 p-6 shadow-sm">
+            <div class="w-12 h-12 mx-auto mb-3 rounded-full bg-primary text-white flex items-center justify-center">Y</div>
+            <h4 class="font-semibold">Youth Ministry</h4>
+            <p class="text-sm text-muted mt-2">Equipping the next generation with faith and purpose.</p>
+          </div>
+          <div class="bg-white rounded-2xl border border-primary/5 p-6 shadow-sm">
+            <div class="w-12 h-12 mx-auto mb-3 rounded-full bg-primary text-white flex items-center justify-center">W</div>
+            <h4 class="font-semibold">Worship Team</h4>
+            <p class="text-sm text-muted mt-2">Crafting moments of presence that lift hearts to God.</p>
+          </div>
+          <div class="bg-white rounded-2xl border border-primary/5 p-6 shadow-sm">
+            <div class="w-12 h-12 mx-auto mb-3 rounded-full bg-primary text-white flex items-center justify-center">C</div>
+            <h4 class="font-semibold">Children’s Church</h4>
+            <p class="text-sm text-muted mt-2">Safe, joyful spaces where kids learn and grow.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-padding bg-white" data-aos="fade-up">
+      <div class="max-w-4xl mx-auto px-6 text-center space-y-4">
+        <h3 class="text-3xl font-serif">Give Generously</h3>
+        <p class="text-muted max-w-2xl mx-auto">“Each of you should give what you have decided in your heart to give, not reluctantly or under compulsion, for God loves a cheerful giver.” — 2 Corinthians 9:7</p>
+        <a href="giving.html" class="inline-flex px-6 py-3 rounded-full bg-[#d4af37] text-primary font-semibold shadow-md">Give Now</a>
+      </div>
+    </section>
+
+    <section class="section-padding bg-primary text-white" data-aos="fade-up">
+      <div class="max-w-4xl mx-auto px-6 text-center space-y-4">
+        <h3 class="text-3xl font-serif">Stay Connected</h3>
+        <p class="text-white/80">Signup for weekly updates, events, and inspiration.</p>
+        <form id="newsletter-form" class="mt-4 flex flex-col sm:flex-row gap-3 justify-center">
+          <input type="email" required placeholder="Your email address" class="px-4 py-3 rounded-full bg-white text-primary w-full sm:w-80">
+          <button type="submit" class="px-6 py-3 rounded-full bg-[#d4af37] text-primary font-semibold">Subscribe</button>
+        </form>
+        <div id="toast" class="hidden mt-2 text-sm text-green-900 bg-green-100 px-3 py-2 rounded-full">Thanks for subscribing!</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-primary text-white pt-14 pb-10" data-aos="fade-up">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-4 gap-8">
+      <div>
+        <div class="flex items-center gap-2 text-lg font-semibold mb-3">
+          <span class="w-10 h-10 rounded-xl gradient-gold flex items-center justify-center text-primary font-bold">CD</span>
+          Church of God Deliverance
+        </div>
+        <p class="text-white/70">A modern church in the city, pursuing presence, purpose, and people.</p>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-3">Visit</h4>
+        <p class="text-white/70">125 Market Street<br>San Francisco, CA</p>
+        <p class="text-white/70 mt-2">Sundays 9 AM & 11 AM</p>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-3">Links</h4>
+        <ul class="space-y-2 text-white/70">
+          <li><a href="about.html" class="hover:text-white">About</a></li>
+          <li><a href="sermons.html" class="hover:text-white">Sermons</a></li>
+          <li><a href="events.html" class="hover:text-white">Events</a></li>
+          <li><a href="giving.html" class="hover:text-white">Giving</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-3">Connect</h4>
+        <ul class="space-y-2 text-white/70">
+          <li>Instagram</li>
+          <li>YouTube</li>
+          <li>Podcast</li>
+        </ul>
+      </div>
+    </div>
+    <div class="max-w-6xl mx-auto px-6 mt-10 text-white/50 text-sm flex flex-col sm:flex-row justify-between items-center">
+      <p>© 2026 Church of God Deliverance. All rights reserved.</p>
+      <a href="/dashboard/login.html" class="hover:text-white">Dashboard Login</a>
+    </div>
+  </footer>
+
+  <script type="module" src="assets/js/main.js"></script>
+</body>
+</html>
